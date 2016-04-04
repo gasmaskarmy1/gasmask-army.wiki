@@ -1,0 +1,5 @@
+Welcome to the gasmask-army wiki!
+
+past the 6 years we have noticed the government has to much power and took our privacy away no ones safe people say anther says were just a bug under a microscope that was before we started we are a group that are against the government for the freedom they took from the people and taking our freedom and privacy.
+
+we stand for freedom and our privacy the government lied to the people the people will rise so why not rise now take a stand and join us and the government is corrupted and there rich while people are homeless we helped the homeless people so were going to create a camera to detect a weapon or bombs so that would stop bombings and shootings the camera of the future it will go in subways and schools and airports and other places like that but back to subject if your reading this our home city is queensbury,NY and glensfalls,NY and youll find our page on Facebook. more coming soon      
